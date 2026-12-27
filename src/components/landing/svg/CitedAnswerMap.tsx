@@ -13,7 +13,7 @@ export const CitedAnswerMap = () => {
         </div>
         <div className="flex-1 flex justify-center">
           <div className="px-3 py-0.5 md:px-4 md:py-1 bg-stone-800 rounded-md">
-            <span className="text-[8px] md:text-[10px] font-bold text-stone-500 tracking-wider">starplum.ai</span>
+            <span className="text-[8px] md:text-[10px] font-bold text-stone-500 tracking-wider">starplum.app</span>
           </div>
         </div>
       </div>
