@@ -8,9 +8,11 @@
     "not_found_handling": "404-page"
   },
   "workers_dev": true,
-  // Uncomment once starplum.app is a zone on this Cloudflare account, then deploy again.
-  // "routes": [
-  //   { "pattern": "starplum.app", "custom_domain": true },
-  //   { "pattern": "www.starplum.app", "custom_domain": true }
-  // ]
+  // starplum.app already has a proxied DNS record, so a route answers before the request
+  // reaches the old Azure origin. www has no record of its own, so it is a custom domain,
+  // which creates one (staging.starplum.app is set up the same way in starplum-frontend).
+  "routes": [
+    { "pattern": "starplum.app/*", "zone_name": "starplum.app" },
+    { "pattern": "www.starplum.app", "custom_domain": true }
+  ]
 }
