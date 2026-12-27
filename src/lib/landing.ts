@@ -16,18 +16,7 @@ export const landingCopy = {
     primaryCTA: "Request Early Access",
     secondaryCTA: "See How It Works",
     trustLine: "Securely architected on private, enterprise-grade cloud infrastructure.",
-    trustedBy: ["Thorne Law", "Sterling & Assoc", "Global Legal", "Nexus IPC", "Vertex Legal"],
   },
-  metrics: [
-    { value: "85%", label: "Time Saved", description: "Average reduction in manual document review time for litigators." },
-    { value: "10,000+", label: "Documents", description: "Engineers can index thousands of complex legal files in seconds." },
-    { value: "100%", label: "Accuracy", description: "AI-generated answers are strictly grounded in your provided documents." },
-  ],
-  socialProof: [
-    { metric: "125k+", description: "Documents analyzed daily across our global user base." },
-    { metric: "SOC-2", description: "Certified infrastructure with enterprise-grade data isolation." },
-    { metric: "99.9%", description: "Uptime guarantee for mission-critical legal research." }
-  ],
   templates: [
     {
       title: "Master Case File Setup",
@@ -50,11 +39,6 @@ export const landingCopy = {
       lastUpdated: "2 weeks ago",
       preview: "Regulatory mapping template for tracking policy adherence across thousands of internal governance documents and external mandates."
     }
-  ],
-  testimonials: [
-    { quote: "Starplum has completely transformed our discovery process. What used to take days now takes minutes.", author: "Jane Thorne", role: "Managing Partner", firm: "Thorne Law Group" },
-    { quote: "The precision and traceability of the answers is unlike anything we've seen in legal tech.", author: "S. Sterling", role: "Senior Counsel", firm: "Sterling & Assoc" },
-    { quote: "Finally, an AI that understands legal nuance and provides verifiable citations.", author: "Michael Nexus", role: "Director of Legal Ops", firm: "Nexus Global" },
   ],
   problem: {
     title: "Document overload is the enemy of precision.",
